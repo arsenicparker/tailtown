@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120">
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,8 L11,4 z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1800" height="1120" fill="#F7F9FC"/>
+<text x="900.0" y="52" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="34" font-weight="700" fill="#20304A">Tail Town Database Design — Logical ERD</text>
+<text x="900.0" y="84" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" fill="#5B6879">Five stores named in the SRS; proposed attributes must be checked against the current schema</text>
+<line x1="55" y1="108" x2="1745" y2="108" stroke="#D9E0E8" stroke-width="2"/>
+<path d="M470,285 L610,285" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M990,285 L1130,285" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1335,610 L1335,465" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="90" y="185" width="380" height="240" rx="15" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="280.0" y="256.16" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">CUSTOMERS</text>
+<text x="280.0" y="284.32000000000005" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">PK  customer_id</text>
+<text x="280.0" y="312.48" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">name</text>
+<text x="280.0" y="340.64000000000004" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">email</text>
+<text x="280.0" y="368.8" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">address / delivery details</text>
+<rect x="610" y="185" width="380" height="250" rx="15" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="800.0" y="247.07999999999998" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">ORDERS</text>
+<text x="800.0" y="275.24" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">PK  order_id</text>
+<text x="800.0" y="303.4" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">FK  customer_id</text>
+<text x="800.0" y="331.56" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">total</text>
+<text x="800.0" y="359.71999999999997" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">payment_method</text>
+<text x="800.0" y="387.88" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">created_at / timestamp</text>
+<rect x="1130" y="185" width="410" height="280" rx="15" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/>
+<text x="1335.0" y="262.08" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">ORDER_ITEMS</text>
+<text x="1335.0" y="290.24" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">PK  order_item_id</text>
+<text x="1335.0" y="318.4" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">FK  order_id</text>
+<text x="1335.0" y="346.56" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">FK  product_id</text>
+<text x="1335.0" y="374.71999999999997" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">quantity</text>
+<text x="1335.0" y="402.88" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">unit_price</text>
+<rect x="1130" y="610" width="410" height="230" rx="15" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="1335.0" y="662.08" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">PRODUCTS</text>
+<text x="1335.0" y="690.24" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">PK  product_id</text>
+<text x="1335.0" y="718.4000000000001" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">title / name</text>
+<text x="1335.0" y="746.5600000000001" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">description</text>
+<text x="1335.0" y="774.72" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">category</text>
+<text x="1335.0" y="802.8800000000001" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">price</text>
+<rect x="610" y="610" width="380" height="230" rx="15" fill="#F0F3F7" stroke="#8995A5" stroke-width="3"/>
+<text x="800.0" y="662.08" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">CONTACT_MESSAGES</text>
+<text x="800.0" y="690.24" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">PK  message_id</text>
+<text x="800.0" y="718.4000000000001" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">name</text>
+<text x="800.0" y="746.5600000000001" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">email</text>
+<text x="800.0" y="774.72" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">message</text>
+<text x="800.0" y="802.8800000000001" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">created_at / timestamp</text>
+<rect x="90" y="640" width="380" height="190" rx="15" fill="#FFF8E8" stroke="#C5A35A" stroke-width="3"/>
+<text x="280.0" y="695.04" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#172437">SCHEMA NOTE</text>
+<text x="280.0" y="718.0799999999999" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#172437">This is a logical design proposal.</text>
+<text x="280.0" y="741.12" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#172437">Confirm actual primary keys, foreign keys,</text>
+<text x="280.0" y="764.16" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#172437">column names and constraints in</text>
+<text x="280.0" y="787.1999999999999" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#172437">tail_town_db before submission.</text>
+<rect x="398.5" y="235.5" width="283" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="540" y="249.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">1 customer places many orders</text>
+<rect x="927.5" y="235.5" width="265" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="1060" y="249.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">1 order contains many items</text>
+<rect x="1312.5" y="520.5" width="355" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="1490" y="534.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">1 product appears in many order items</text>
+<text x="900" y="920" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" fill="#5B6879">Relationship summary: Customers 1—M Orders • Orders 1—M Order_Items • Products 1—M Order_Items</text>
+<text x="900" y="952" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" fill="#5B6879">Contact_Messages is an independent submission store in this logical model.</text>
+<text x="900.0" y="1100" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="15" fill="#5B6879">Tail Town • BCG502 SEAM Lab • Program 3: Software Design with Scrum and Jira</text>
+</svg>

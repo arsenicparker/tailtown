@@ -1,0 +1,30 @@
+* f67ff33 (HEAD -> main) TAIL-34 docs: update TDD evidence and final project estimates
+*   196fe9e TAIL-34 merge: integrate tested cart reset
+|\  
+| * 4fc920e (feature/TAIL-34-cart-reset) TAIL-34 feat: implement tested cart reset after order
+| * 6a56c58 TAIL-34 test: specify empty-cart reset after order
+|/  
+* 28f6121 test: record final verification run
+* eaa06e6 docs: reconcile Jira estimates and remaining exam actions
+* 72a3ce9 (tag: v1.0) docs: refresh final Git history transcript
+* 9d001df docs: update Sprint 3 and exam checklist
+* 4121fdf docs: add working-copy verification summary
+* 9378938 docs: refresh SCM commit graph
+* 3ff3771 docs: add Program 2 to 5 evidence and corrected estimates
+* b74c9c7 docs: finalize Git graph transcript
+* 73b36e6 test: record final passing cart test run
+* cdc7f6f docs: record reproducible LOC count
+* 10ede3c docs: record SEAM practical execution evidence
+* 45fc625 chore: record final verification output
+*   cf5361e TAIL-33 merge: resolve documentation conflict
+|\  
+| * a236c30 (feature/TAIL-32-order-validation) TAIL-32 docs: record order validation change
+* | 0f34002 TAIL-33 docs: record environment configuration change
+|/  
+* 9c7282a TAIL-32 docs: add merge conflict exercise baseline
+*   f160806 merge: integrate tested cart core
+|\  
+| * dcae63a (feature/TAIL-31-cart-core-tests) TAIL-31 feat: implement tested cart core operations
+| * 5154f28 TAIL-31 test: specify cart behaviour before implementation
+|/  
+* e9b8710 chore: baseline Tail Town full-stack working copy

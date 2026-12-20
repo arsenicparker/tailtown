@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1800" viewBox="0 0 1500 1800"><rect width="1500" height="1800" fill="#F7F9FC"/>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L0,8 L11,4 z" fill="#5D6B7D"/></marker></defs>
+<text x="750.0" y="50" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#20304A">Module 1 — Cart Total Calculation</text>
+<text x="750.0" y="82" text-anchor="middle" font-family="Arial" font-size="17" fill="#5B6879">Detailed design flowchart for the shopping cart total module</text>
+<path d="M750,205 L750,270" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M750,365 L750,430" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M500,497 L295,497 L295,625" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="250" y="538" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="295" y="560" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">YES</text>
+<path d="M750,565 L750,625" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="755" y="578" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="800" y="600" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">NO</text>
+<path d="M750,720 L750,790" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M750,885 L750,955" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M970,1018 L1050,1018" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="965" y="968" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="1010" y="990" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">YES</text>
+<path d="M750,1080 L750,1150" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="755" y="1098" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="800" y="1120" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">NO</text>
+<path d="M750,1245 L750,1300" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M750,1395 L750,1445" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M530,1507 L390,1507 L390,837 L530,837" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="345" y="1158" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="390" y="1180" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">YES</text>
+<path d="M750,1570 L750,1645" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="755" y="1590" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="800" y="1612" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">NO</text>
+<rect x="580" y="125" width="340" height="80" rx="40.0" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="750.0" y="172.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">START</text>
+<rect x="480" y="270" width="540" height="95" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="750.0" y="324.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Receive cart item list</text>
+<polygon points="750.0,430 1000,497.5 750.0,565 500,497.5" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/>
+<text x="750.0" y="504.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Is cart empty?</text>
+<rect x="85" y="625" width="420" height="95" rx="47.5" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="295.0" y="679.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Return total = 0</text>
+<rect x="530" y="625" width="440" height="95" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="750.0" y="679.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Set total = 0</text>
+<rect x="530" y="790" width="440" height="95" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="750.0" y="831.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Validate current item</text>
+<text x="750.0" y="858.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">price and quantity</text>
+<polygon points="750.0,955 970,1017.5 750.0,1080 530,1017.5" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/>
+<text x="750.0" y="1024.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Any invalid item?</text>
+<rect x="1050" y="970" width="380" height="95" rx="47.5" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="1240.0" y="1024.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Return validation error</text>
+<rect x="530" y="1150" width="440" height="95" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="750.0" y="1191.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Calculate line total</text>
+<text x="750.0" y="1218.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">price × quantity</text>
+<rect x="530" y="1300" width="440" height="95" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="750.0" y="1354.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Add line total to total</text>
+<polygon points="750.0,1445 970,1507.5 750.0,1570 530,1507.5" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/>
+<text x="750.0" y="1514.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">More items to process?</text>
+<rect x="530" y="1645" width="440" height="85" rx="42.5" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="750.0" y="1694.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Return total</text>
+<text x="750.0" y="1776" text-anchor="middle" font-family="Arial" font-size="15" fill="#5B6879">Empty carts return zero. Use a consistent decimal-safe representation for currency.</text></svg>

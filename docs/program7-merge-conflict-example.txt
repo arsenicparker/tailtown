@@ -1,0 +1,12 @@
+Actual conflict scenario captured during the local Git merge:
+
+<<<<<<< HEAD
+change-status = include environment configuration
+=======
+change-status = include order validation
+>>>>>>> feature/TAIL-32-order-validation
+
+Resolved file committed to main:
+
+Tail Town SCM conflict demonstration
+change-status = include order validation and environment configuration (resolved)

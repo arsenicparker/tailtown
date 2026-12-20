@@ -7,10 +7,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body> 
+  
   <div id="splash-banner">
-  <img src="https://github.com/arsenicparker/tailtown/blob/main/WhatsApp%20Image%202025-12-26%20at%2021.00.34.jpeg?raw=true" alt="Tail Town Banner" class="banner-img" />
-
+  <picture class="banner-picture">
+    <source media="(max-width: 768px)" srcset="assets/banner-mobile.webp" />
+    <img src="assets/banner-desktop.webp" alt="Tail Town Banner" class="banner-img" />
+  </picture>
+  
   <button id="enter-site-btn">Meow on →</button>
 </div>
   <header>
@@ -126,8 +130,7 @@
     <p>Delivering your pet's happiness in 15 mins 🚀</p>
   </footer>
 
+  <script src="cart-core.js"></script>
   <script src="app.js"></script>
 </body>
-
 </html>
-

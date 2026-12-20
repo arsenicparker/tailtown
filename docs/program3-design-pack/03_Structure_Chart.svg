@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1320" viewBox="0 0 1800 1320">
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,8 L11,4 z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1800" height="1320" fill="#F7F9FC"/>
+<text x="900.0" y="52" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="34" font-weight="700" fill="#20304A">Structure Chart — Transform Analysis</text>
+<text x="900.0" y="84" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" fill="#5B6879">Input handling (afferent) → central business transform → output / data access (efferent)</text>
+<line x1="55" y1="108" x2="1745" y2="108" stroke="#D9E0E8" stroke-width="2"/>
+<path d="M760,235 L310,300" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M900,235 L900,300" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1040,235 L1490,300" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M310,405 L310,445 L180,445 L180,485" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M310,405 L310,445 L440,445 L440,485" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M900,405 L900,440 L770,440 L770,485" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M900,405 L900,450 L1010,450 L1010,485" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M900,405 L900,610 L770,610 L770,640" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M900,405 L900,610 L1010,610 L1010,640" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1490,405 L1490,445 L1360,445 L1360,485" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1490,405 L1490,440 L1620,440 L1620,485" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1490,405 L1490,640 L1490,680" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="610" y="135" width="580" height="100" rx="15" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="900.0" y="194.52" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="28" font-weight="700" fill="#172437">TAIL TOWN APPLICATION</text>
+<rect x="70" y="300" width="480" height="105" rx="15" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="310.0" y="345.3" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#172437">AFFERENT BRANCH</text>
+<text x="310.0" y="376.02" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#172437">Request / input handling</text>
+<rect x="660" y="300" width="480" height="105" rx="15" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/>
+<text x="900.0" y="345.3" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#172437">CENTRAL TRANSFORM</text>
+<text x="900.0" y="376.02" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#172437">Core business processing</text>
+<rect x="1250" y="300" width="480" height="105" rx="15" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="1490.0" y="345.3" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#172437">EFFERENT BRANCH</text>
+<text x="1490.0" y="376.02" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#172437">Data access / response</text>
+<rect x="70" y="485" width="220" height="105" rx="15" fill="#F0F3F7" stroke="#8995A5" stroke-width="3"/>
+<text x="180.0" y="531.5" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Receive request</text>
+<text x="180.0" y="557.1" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">/ form data</text>
+<rect x="330" y="485" width="220" height="105" rx="15" fill="#F0F3F7" stroke="#8995A5" stroke-width="3"/>
+<text x="440.0" y="531.5" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Validate fields</text>
+<text x="440.0" y="557.1" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">and route action</text>
+<rect x="660" y="485" width="220" height="105" rx="15" fill="#F0F3F7" stroke="#8995A5" stroke-width="3"/>
+<text x="770.0" y="531.5" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Product service</text>
+<text x="770.0" y="557.1" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Browse / search / filter</text>
+<rect x="900" y="485" width="220" height="105" rx="15" fill="#F0F3F7" stroke="#8995A5" stroke-width="3"/>
+<text x="1010.0" y="531.5" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Cart service</text>
+<text x="1010.0" y="557.1" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Quantities / total</text>
+<rect x="660" y="640" width="220" height="105" rx="15" fill="#F0F3F7" stroke="#8995A5" stroke-width="3"/>
+<text x="770.0" y="686.5" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Checkout service</text>
+<text x="770.0" y="712.1" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Validate / create order</text>
+<rect x="900" y="640" width="220" height="105" rx="15" fill="#F0F3F7" stroke="#8995A5" stroke-width="3"/>
+<text x="1010.0" y="686.5" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Contact service</text>
+<text x="1010.0" y="712.1" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Validate / submit</text>
+<rect x="1250" y="485" width="220" height="105" rx="15" fill="#F0F3F7" stroke="#8995A5" stroke-width="3"/>
+<text x="1360.0" y="531.5" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">MySQL repositories</text>
+<text x="1360.0" y="557.1" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Products / Customers</text>
+<rect x="1510" y="485" width="220" height="105" rx="15" fill="#F0F3F7" stroke="#8995A5" stroke-width="3"/>
+<text x="1620.0" y="531.5" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Orders / Order_Items /</text>
+<text x="1620.0" y="557.1" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Contact_Messages</text>
+<rect x="1380" y="680" width="220" height="105" rx="15" fill="#F0F3F7" stroke="#8995A5" stroke-width="3"/>
+<text x="1490.0" y="726.5" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">Format result / status</text>
+<text x="1490.0" y="752.1" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">for the UI</text>
+<rect x="190" y="970" width="430" height="120" rx="15" fill="#E9F5EB" stroke="#4F8F64" stroke-width="3"/>
+<text x="405.0" y="1023.6999999999999" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#172437">High cohesion</text>
+<text x="405.0" y="1050.58" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#172437">Each module performs one focused role</text>
+<rect x="685" y="970" width="430" height="120" rx="15" fill="#E9F5EB" stroke="#4F8F64" stroke-width="3"/>
+<text x="900.0" y="1023.6999999999999" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#172437">Low coupling</text>
+<text x="900.0" y="1050.58" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#172437">Modules exchange only required data</text>
+<rect x="1180" y="970" width="430" height="120" rx="15" fill="#E9F5EB" stroke="#4F8F64" stroke-width="3"/>
+<text x="1395.0" y="1023.6999999999999" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#172437">Data access is isolated</text>
+<text x="1395.0" y="1050.58" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#172437">UI modules do not issue SQL directly</text>
+<text x="900" y="930" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" fill="#5B6879">Design responsibility boundaries</text>
+<text x="900.0" y="1300" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="15" fill="#5B6879">Tail Town • BCG502 SEAM Lab • Program 3: Software Design with Scrum and Jira</text>
+</svg>

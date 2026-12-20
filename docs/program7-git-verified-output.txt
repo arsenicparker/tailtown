@@ -1,0 +1,61 @@
+Git status:
+## main
+ D docs/jira-final-status-2026-12-19.md.tmp
+ M docs/jira-latest-status-2026-12-19.md
+?? docs/program7-git-verified-output.txt
+
+Recent commit graph:
+* 6b15c53 (HEAD -> main, tag: v1.2-exam-tracking) docs: refresh SEAM evidence and final Jira audit
+* 6ff740a docs: align final LOC and release tag summary
+* 19f20e0 test: record seven passing Tail Town unit tests
+* d280014 (tag: v1.1-cart-reset) docs: refresh SCM branch graph and disclose local Jira markers
+* f67ff33 TAIL-34 docs: update TDD evidence and final project estimates
+*   196fe9e TAIL-34 merge: integrate tested cart reset
+|\  
+| * 4fc920e (feature/TAIL-34-cart-reset) TAIL-34 feat: implement tested cart reset after order
+| * 6a56c58 TAIL-34 test: specify empty-cart reset after order
+|/  
+* 28f6121 test: record final verification run
+* eaa06e6 docs: reconcile Jira estimates and remaining exam actions
+* 72a3ce9 (tag: v1.0) docs: refresh final Git history transcript
+* 9d001df docs: update Sprint 3 and exam checklist
+* 4121fdf docs: add working-copy verification summary
+* 9378938 docs: refresh SCM commit graph
+* 3ff3771 docs: add Program 2 to 5 evidence and corrected estimates
+* b74c9c7 docs: finalize Git graph transcript
+* 73b36e6 test: record final passing cart test run
+* cdc7f6f docs: record reproducible LOC count
+
+Tags:
+v1.0            Tail Town SEAM practical baseline
+v1.1-cart-reset Tail Town cart reset XP iteration
+v1.2-exam-tracking Updated SEAM practical tracking and Jira evidence
+
+Remotes:
+
+--- verified final git ---
+* f8ec79e (HEAD -> main) test: record latest seven passing unit tests
+* 2b6ef4e docs: capture final Git refs and clean audit files
+* 6b15c53 (tag: v1.2-exam-tracking) docs: refresh SEAM evidence and final Jira audit
+* 6ff740a docs: align final LOC and release tag summary
+* 19f20e0 test: record seven passing Tail Town unit tests
+* d280014 (tag: v1.1-cart-reset) docs: refresh SCM branch graph and disclose local Jira markers
+* f67ff33 TAIL-34 docs: update TDD evidence and final project estimates
+*   196fe9e TAIL-34 merge: integrate tested cart reset
+|\  
+| * 4fc920e (feature/TAIL-34-cart-reset) TAIL-34 feat: implement tested cart reset after order
+| * 6a56c58 TAIL-34 test: specify empty-cart reset after order
+|/  
+* 28f6121 test: record final verification run
+* eaa06e6 docs: reconcile Jira estimates and remaining exam actions
+* 72a3ce9 (tag: v1.0) docs: refresh final Git history transcript
+* 9d001df docs: update Sprint 3 and exam checklist
+* 4121fdf docs: add working-copy verification summary
+* 9378938 docs: refresh SCM commit graph
+* 3ff3771 docs: add Program 2 to 5 evidence and corrected estimates
+* b74c9c7 docs: finalize Git graph transcript
+* 73b36e6 test: record final passing cart test run
+* cdc7f6f docs: record reproducible LOC count
+v1.0            Tail Town SEAM practical baseline
+v1.1-cart-reset Tail Town cart reset XP iteration
+v1.2-exam-tracking Updated SEAM practical tracking and Jira evidence

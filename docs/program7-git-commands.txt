@@ -1,0 +1,41 @@
+Commands run in the local working copy (short summary):
+
+git init -b main
+git add .
+git commit -m "chore: baseline Tail Town full-stack working copy"
+git checkout -b feature/TAIL-31-cart-core-tests
+git add tests
+git commit -m "TAIL-31 test: specify cart behaviour before implementation"
+npm test  # RED: cart-core module not found
+# Implement cart-core.js and wire app.js to it
+npm test  # GREEN: six tests pass
+git add cart-core.js app.js index.html tests docs
+git commit -m "TAIL-31 feat: implement tested cart core operations"
+git checkout main
+git merge --no-ff feature/TAIL-31-cart-core-tests
+git checkout -b feature/TAIL-32-order-validation
+# Update docs/merge-conflict-demo.txt on this branch and commit
+git checkout main
+# Update the same line differently on main and commit
+git merge --no-ff feature/TAIL-32-order-validation  # genuine content conflict
+# Resolve docs/merge-conflict-demo.txt, then:
+git add docs/merge-conflict-demo.txt
+git commit -m "TAIL-33 merge: resolve documentation conflict"
+git tag -a v1.0 -m "Tail Town SEAM practical baseline"
+git log --oneline --graph --decorate --all
+git status
+
+# Second XP/TDD demonstration cycle (local-only commit markers)
+git checkout -b feature/TAIL-34-cart-reset
+# Add a test for clearing the cart after successful order placement
+npm test  # RED: clearCart is not a function
+git add tests/cart-core.test.js docs/program6-tdd-cycle2-red-output.txt
+git commit -m "TAIL-34 test: specify empty-cart reset after order"
+# Implement clearCart and call it from clearCartAndClose()
+npm test  # GREEN: seven tests pass
+git add cart-core.js app.js docs/program6-tdd-cycle2-green-output.txt
+git commit -m "TAIL-34 feat: implement tested cart reset after order"
+git checkout main
+git merge --no-ff feature/TAIL-34-cart-reset -m "TAIL-34 merge: integrate tested cart reset"
+
+NOTE: TAIL-31 through TAIL-34 in these local Git commit subjects are demonstration references only. Jira currently contains issues TAIL-1 through TAIL-29; these later issue keys were not created in Jira and should not be presented as Jira-linked records.

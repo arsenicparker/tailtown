@@ -1,0 +1,12 @@
+{
+  "index.html": 118,
+  "styles.css": 562,
+  "app.js": 291,
+  "cart-core.js": 38,
+  "backend/server.js": 194,
+  "database/tail_town_schema.sql": 136,
+  "frontend_total": 1009,
+  "backend_plus_sql": 330,
+  "full_stack_total": 1339,
+  "counting_rule": "non-empty source lines including comments; excludes blank lines, package manifests, assets, node_modules and CI yaml"
+}
