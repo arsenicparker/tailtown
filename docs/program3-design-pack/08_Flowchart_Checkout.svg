@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1800" viewBox="0 0 1500 1800"><rect width="1500" height="1800" fill="#F7F9FC"/>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L0,8 L11,4 z" fill="#5D6B7D"/></marker></defs>
+<text x="750.0" y="50" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#20304A">Module 2 — Checkout and Order Persistence</text>
+<text x="750.0" y="82" text-anchor="middle" font-family="Arial" font-size="17" fill="#5B6879">Detailed design flowchart with validation and transaction handling</text>
+<path d="M750,195 L750,250" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M750,340 L750,405" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M530,465 L300,465 L300,600" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="255" y="518" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="300" y="540" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">NO</text>
+<path d="M750,525 L750,600" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="755" y="543" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="800" y="565" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">YES</text>
+<path d="M970,660 L1210,660 L1210,800" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1165" y="713" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="1210" y="735" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">NO</text>
+<path d="M750,720 L750,800" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="755" y="743" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="800" y="765" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">YES</text>
+<path d="M750,895 L750,965" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M750,1085 L750,1145" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M970,1205 L1210,1205 L1210,1360" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1165" y="1268" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="1210" y="1290" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">NO</text>
+<path d="M750,1265 L750,1360" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="755" y="1298" width="90" height="32" rx="6" fill="#FFFFFF" stroke="#DDE4EC"/>
+<text x="800" y="1320" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#172437">YES</text>
+<path d="M750,1460 L750,1520" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M750,1620 L750,1690" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="580" y="120" width="340" height="75" rx="37.5" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="750.0" y="164.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">START</text>
+<rect x="500" y="250" width="500" height="90" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="750.0" y="288.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Receive customer details, cart,</text>
+<text x="750.0" y="315.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">and payment selection</text>
+<polygon points="750.0,405 970,465.0 750.0,525 530,465.0" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/>
+<text x="750.0" y="472.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Required details valid?</text>
+<rect x="80" y="600" width="430" height="95" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="295.0" y="654.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Return validation error</text>
+<polygon points="750.0,600 970,660.0 750.0,720 530,660.0" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/>
+<text x="750.0" y="653.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Cart non-empty and method</text>
+<text x="750.0" y="680.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">is UPI or COD?</text>
+<rect x="1000" y="800" width="420" height="95" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="1210.0" y="854.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Return checkout error</text>
+<rect x="530" y="800" width="440" height="95" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="750.0" y="854.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Begin database transaction</text>
+<rect x="530" y="965" width="440" height="120" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="750.0" y="1018.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Save customer, order header</text>
+<text x="750.0" y="1045.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">and every order item</text>
+<polygon points="750.0,1145 970,1205.0 750.0,1265 530,1205.0" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/>
+<text x="750.0" y="1212.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Database operations successful?</text>
+<rect x="1000" y="1360" width="420" height="100" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="1210.0" y="1403.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Rollback; keep cart unchanged;</text>
+<text x="1210.0" y="1430.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">return error</text>
+<rect x="530" y="1360" width="440" height="100" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="750.0" y="1417.0" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Commit transaction</text>
+<rect x="530" y="1520" width="440" height="100" rx="10" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="750.0" y="1563.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">Clear cart and return</text>
+<text x="750.0" y="1590.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">order confirmation</text>
+<rect x="600" y="1690" width="340" height="75" rx="37.5" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="770.0" y="1734.5" text-anchor="middle" font-family="Arial" font-size="20" fill="#172437" font-weight="600">END</text>
+<text x="750.0" y="1776" text-anchor="middle" font-family="Arial" font-size="15" fill="#5B6879">UPI/COD are payment-method selections; this flow does not claim that a live payment gateway is integrated.</text></svg>

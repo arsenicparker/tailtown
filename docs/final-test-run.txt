@@ -1,0 +1,74 @@
+
+> tail-town-backend@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: adds a product with quantity one without mutating the original cart
+ok 1 - adds a product with quantity one without mutating the original cart
+  ---
+  duration_ms: 2.052388
+  type: 'test'
+  ...
+# Subtest: adding an existing product increments its quantity
+ok 2 - adding an existing product increments its quantity
+  ---
+  duration_ms: 0.381515
+  type: 'test'
+  ...
+# Subtest: decreasing quantity to zero removes the item
+ok 3 - decreasing quantity to zero removes the item
+  ---
+  duration_ms: 0.342136
+  type: 'test'
+  ...
+# Subtest: cart count sums item quantities
+ok 4 - cart count sums item quantities
+  ---
+  duration_ms: 0.334184
+  type: 'test'
+  ...
+# Subtest: subtotal and delivery totals are calculated consistently
+ok 5 - subtotal and delivery totals are calculated consistently
+  ---
+  duration_ms: 0.408445
+  type: 'test'
+  ...
+# Subtest: empty cart has zero delivery fee
+ok 6 - empty cart has zero delivery fee
+  ---
+  duration_ms: 0.234066
+  type: 'test'
+  ...
+# Subtest: clearing the cart returns an empty cart after order placement
+ok 7 - clearing the cart returns an empty cart after order placement
+  ---
+  duration_ms: 0.269159
+  type: 'test'
+  ...
+# Subtest: schema declares all five Tail Town tables
+ok 8 - schema declares all five Tail Town tables
+  ---
+  duration_ms: 1.81698
+  type: 'test'
+  ...
+# Subtest: orders table references customers
+ok 9 - orders table references customers
+  ---
+  duration_ms: 0.640258
+  type: 'test'
+  ...
+# Subtest: order_items references both orders and products
+ok 10 - order_items references both orders and products
+  ---
+  duration_ms: 0.599467
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 126.025197

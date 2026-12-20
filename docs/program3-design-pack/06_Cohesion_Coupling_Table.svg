@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1180" viewBox="0 0 1900 1180"><rect width="1900" height="1180" fill="#F7F9FC"/>
+<text x="950" y="55" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#20304A">Cohesion and Coupling Analysis</text>
+<text x="950" y="87" text-anchor="middle" font-family="Arial" font-size="18" fill="#5B6879">Proposed design improvements — review against the actual Tail Town implementation</text>
+<rect x="60" y="135" width="335" height="70" fill="#20304A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="227.5" y="178" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#FFFFFF">Module</text>
+<rect x="395" y="135" width="255" height="70" fill="#20304A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="522.5" y="178" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#FFFFFF">Cohesion type</text>
+<rect x="650" y="135" width="250" height="70" fill="#20304A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="775.0" y="178" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#FFFFFF">Coupling type</text>
+<rect x="900" y="135" width="940" height="70" fill="#20304A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1370.0" y="178" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#FFFFFF">Improvement made</text>
+<rect x="60" y="205" width="335" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="227.5" y="267.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Product service</text>
+<rect x="395" y="205" width="255" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="522.5" y="267.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Functional</text>
+<rect x="650" y="205" width="250" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="775.0" y="267.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Data coupling</text>
+<rect x="900" y="205" width="940" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="1370.0" y="255.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">Keep browse, search and category filtering together; pass structured product</text>
+<text x="1370.0" y="278.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">records to the UI.</text>
+<rect x="60" y="317" width="335" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="227.5" y="379.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Shopping cart service</text>
+<rect x="395" y="317" width="255" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="522.5" y="379.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Functional</text>
+<rect x="650" y="317" width="250" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="775.0" y="379.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Data coupling</text>
+<rect x="900" y="317" width="940" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="1370.0" y="367.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">Keep add/remove/update/total operations together; avoid direct SQL access from</text>
+<text x="1370.0" y="390.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">presentation code.</text>
+<rect x="60" y="429" width="335" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="227.5" y="491.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Checkout / order service</text>
+<rect x="395" y="429" width="255" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="522.5" y="491.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Functional</text>
+<rect x="650" y="429" width="250" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="775.0" y="491.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Data coupling</text>
+<rect x="900" y="429" width="940" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="1370.0" y="479.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">Coordinate checkout validation and order creation via explicit customer, cart and</text>
+<text x="1370.0" y="502.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">payment data.</text>
+<rect x="60" y="541" width="335" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="227.5" y="603.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Product repository</text>
+<rect x="395" y="541" width="255" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="522.5" y="603.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Functional</text>
+<rect x="650" y="541" width="250" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="775.0" y="603.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Data coupling</text>
+<rect x="900" y="541" width="940" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="1370.0" y="591.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">Encapsulate product queries and return product records instead of exposing</text>
+<text x="1370.0" y="614.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">database details.</text>
+<rect x="60" y="653" width="335" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="227.5" y="715.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Order repository</text>
+<rect x="395" y="653" width="255" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="522.5" y="715.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Functional</text>
+<rect x="650" y="653" width="250" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="775.0" y="715.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Data coupling</text>
+<rect x="900" y="653" width="940" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="1370.0" y="703.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">Persist order header and line items using a transaction; return a clear</text>
+<text x="1370.0" y="726.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">success/error result.</text>
+<rect x="60" y="765" width="335" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="227.5" y="827.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Contact service</text>
+<rect x="395" y="765" width="255" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="522.5" y="827.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Functional</text>
+<rect x="650" y="765" width="250" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="775.0" y="827.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Data coupling</text>
+<rect x="900" y="765" width="940" height="112" fill="#F0F4F8" stroke="#D4DDE6" stroke-width="2"/>
+<text x="1370.0" y="815.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">Separate message validation from storage; pass a contact-message structure to the</text>
+<text x="1370.0" y="838.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">repository.</text>
+<rect x="60" y="877" width="335" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="227.5" y="939.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">UI / presentation</text>
+<rect x="395" y="877" width="255" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="522.5" y="939.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Functional</text>
+<rect x="650" y="877" width="250" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="775.0" y="939.3" text-anchor="middle" font-family="Arial" font-size="18" fill="#172437" font-weight="700">Data coupling</text>
+<rect x="900" y="877" width="940" height="112" fill="#FFFFFF" stroke="#D4DDE6" stroke-width="2"/>
+<text x="1370.0" y="927.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">Collect user input and display responses; do not let UI components construct SQL</text>
+<text x="1370.0" y="950.45" text-anchor="middle" font-family="Arial" font-size="17" fill="#172437" font-weight="400">queries.</text>
+<rect x="60" y="1014" width="1780" height="95" rx="12" fill="#E9F5EB" stroke="#77A983" stroke-width="2"/>
+<text x="85" y="1052" font-family="Arial" font-size="20" font-weight="700" fill="#2B6B3A">Design target:</text>
+<text x="250" y="1052" font-family="Arial" font-size="20" fill="#2B6B3A">High cohesion — each module has one focused responsibility; low coupling — modules exchange only necessary data.</text>
+<text x="950" y="1155" text-anchor="middle" font-family="Arial" font-size="14" fill="#5B6879">Tail Town • Program 3 • Proposed design assessment, not measured static-analysis results</text></svg>

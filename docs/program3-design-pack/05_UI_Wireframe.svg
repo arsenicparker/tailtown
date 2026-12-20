@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1480" viewBox="0 0 2200 1480">
+<rect width="2200" height="1480" fill="#F7F9FC"/>
+<text x="1100.0" y="55" text-anchor="middle" font-family="Arial" font-size="36" font-weight="700" fill="#20304A">Tail Town UI Wireframes</text>
+<text x="1100.0" y="88" text-anchor="middle" font-family="Arial" font-size="18" fill="#5B6879">Simple structural wireframes for the catalogue, cart / checkout and Contact Us screens</text>
+<text x="350" y="145" font-family="Arial" font-size="24" font-weight="700" text-anchor="middle" fill="#20304A">1. Product catalogue</text>
+<rect x="50" y="170" width="650" height="1190" rx="18" fill="#FFFFFF" stroke="#20304A" stroke-width="3"/>
+<text x="1055" y="145" font-family="Arial" font-size="24" font-weight="700" text-anchor="middle" fill="#20304A">2. Shopping cart / checkout</text>
+<rect x="755" y="170" width="650" height="1190" rx="18" fill="#FFFFFF" stroke="#20304A" stroke-width="3"/>
+<text x="1760" y="145" font-family="Arial" font-size="24" font-weight="700" text-anchor="middle" fill="#20304A">3. Contact Us</text>
+<rect x="1460" y="170" width="650" height="1190" rx="18" fill="#FFFFFF" stroke="#20304A" stroke-width="3"/>
+<rect x="70" y="195" width="610" height="85" rx="10" fill="#EAF0FA" stroke="#20304A" stroke-width="2"/>
+<text x="90" y="230" font-family="Arial" font-size="24" font-weight="700" text-anchor="start" fill="#172437">TAIL TOWN</text>
+<text x="90" y="258" font-family="Arial" font-size="16" font-weight="400" text-anchor="start" fill="#5B6879">Pet essentials</text>
+<text x="620" y="238" font-family="Arial" font-size="18" font-weight="700" text-anchor="end" fill="#172437">Cart (2)</text>
+<rect x="82" y="300" width="586" height="55" rx="8" fill="#FFFFFF" stroke="#95A2B2" stroke-width="2"/>
+<text x="102" y="334" font-family="Arial" font-size="18" font-weight="400" text-anchor="start" fill="#5B6879">Search pet products…</text>
+<rect x="82" y="370" width="586" height="55" rx="8" fill="#F0F3F7" stroke="#95A2B2" stroke-width="2"/>
+<text x="100" y="403" font-family="Arial" font-size="17" font-weight="400" text-anchor="start" fill="#172437">All  |  Food  |  Toys  |  Grooming  |  Accessories</text>
+<rect x="82" y="455" width="275" height="300" rx="10" fill="#FFFFFF" stroke="#B7C1CC" stroke-width="2"/>
+<rect x="98" y="470" width="243" height="145" rx="6" fill="#F0F3F7" stroke="#D3D9E0" stroke-width="2"/>
+<text x="219" y="553" font-family="Arial" font-size="17" font-weight="400" text-anchor="middle" fill="#5B6879">Product image</text>
+<text x="100" y="646" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#172437">Pet food</text>
+<text x="100" y="677" font-family="Arial" font-size="18" font-weight="400" text-anchor="start" fill="#172437">₹699</text>
+<rect x="98" y="697" width="243" height="43" rx="7" fill="#E8F4F3" stroke="#287D80" stroke-width="2"/>
+<text x="219" y="725" font-family="Arial" font-size="17" font-weight="700" text-anchor="middle" fill="#287D80">Add to Cart</text>
+<rect x="375" y="455" width="275" height="300" rx="10" fill="#FFFFFF" stroke="#B7C1CC" stroke-width="2"/>
+<rect x="391" y="470" width="243" height="145" rx="6" fill="#F0F3F7" stroke="#D3D9E0" stroke-width="2"/>
+<text x="512" y="553" font-family="Arial" font-size="17" font-weight="400" text-anchor="middle" fill="#5B6879">Product image</text>
+<text x="393" y="646" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#172437">Chew toy</text>
+<text x="393" y="677" font-family="Arial" font-size="18" font-weight="400" text-anchor="start" fill="#172437">₹249</text>
+<rect x="391" y="697" width="243" height="43" rx="7" fill="#E8F4F3" stroke="#287D80" stroke-width="2"/>
+<text x="512" y="725" font-family="Arial" font-size="17" font-weight="700" text-anchor="middle" fill="#287D80">Add to Cart</text>
+<rect x="82" y="790" width="275" height="300" rx="10" fill="#FFFFFF" stroke="#B7C1CC" stroke-width="2"/>
+<rect x="98" y="805" width="243" height="145" rx="6" fill="#F0F3F7" stroke="#D3D9E0" stroke-width="2"/>
+<text x="219" y="888" font-family="Arial" font-size="17" font-weight="400" text-anchor="middle" fill="#5B6879">Product image</text>
+<text x="100" y="981" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#172437">Grooming kit</text>
+<text x="100" y="1012" font-family="Arial" font-size="18" font-weight="400" text-anchor="start" fill="#172437">₹399</text>
+<rect x="98" y="1032" width="243" height="43" rx="7" fill="#E8F4F3" stroke="#287D80" stroke-width="2"/>
+<text x="219" y="1060" font-family="Arial" font-size="17" font-weight="700" text-anchor="middle" fill="#287D80">Add to Cart</text>
+<rect x="375" y="790" width="275" height="300" rx="10" fill="#FFFFFF" stroke="#B7C1CC" stroke-width="2"/>
+<rect x="391" y="805" width="243" height="145" rx="6" fill="#F0F3F7" stroke="#D3D9E0" stroke-width="2"/>
+<text x="512" y="888" font-family="Arial" font-size="17" font-weight="400" text-anchor="middle" fill="#5B6879">Product image</text>
+<text x="393" y="981" font-family="Arial" font-size="19" font-weight="700" text-anchor="start" fill="#172437">Pet bed</text>
+<text x="393" y="1012" font-family="Arial" font-size="18" font-weight="400" text-anchor="start" fill="#172437">₹1,299</text>
+<rect x="391" y="1032" width="243" height="43" rx="7" fill="#E8F4F3" stroke="#287D80" stroke-width="2"/>
+<text x="512" y="1060" font-family="Arial" font-size="17" font-weight="700" text-anchor="middle" fill="#287D80">Add to Cart</text>
+<rect x="775" y="195" width="610" height="85" rx="10" fill="#EAF0FA" stroke="#20304A" stroke-width="2"/>
+<text x="795" y="230" font-family="Arial" font-size="24" font-weight="700" text-anchor="start" fill="#172437">YOUR CART</text>
+<text x="795" y="258" font-family="Arial" font-size="16" font-weight="400" text-anchor="start" fill="#5B6879">Review items and checkout</text>
+<rect x="785" y="310" width="590" height="100" rx="8" fill="#FFFFFF" stroke="#B7C1CC" stroke-width="2"/>
+<rect x="800" y="325" width="72" height="70" rx="5" fill="#F0F3F7" stroke="#D3D9E0" stroke-width="2"/>
+<text x="885" y="352" font-family="Arial" font-size="18" font-weight="700" text-anchor="start" fill="#172437">Pet food • Qty 1</text>
+<text x="885" y="380" font-family="Arial" font-size="18" font-weight="400" text-anchor="start" fill="#172437">₹699</text>
+<text x="1350" y="368" font-family="Arial" font-size="17" font-weight="700" text-anchor="end" fill="#172437">−  1  +</text>
+<rect x="785" y="430" width="590" height="100" rx="8" fill="#FFFFFF" stroke="#B7C1CC" stroke-width="2"/>
+<rect x="800" y="445" width="72" height="70" rx="5" fill="#F0F3F7" stroke="#D3D9E0" stroke-width="2"/>
+<text x="885" y="472" font-family="Arial" font-size="18" font-weight="700" text-anchor="start" fill="#172437">Chew toy • Qty 2</text>
+<text x="885" y="500" font-family="Arial" font-size="18" font-weight="400" text-anchor="start" fill="#172437">₹498</text>
+<text x="1350" y="488" font-family="Arial" font-size="17" font-weight="700" text-anchor="end" fill="#172437">−  1  +</text>
+<rect x="785" y="555" width="590" height="155" rx="8" fill="#F0F3F7" stroke="#B7C1CC" stroke-width="2"/>
+<text x="810" y="590" font-family="Arial" font-size="18" font-weight="400" text-anchor="start" fill="#172437">Subtotal</text>
+<text x="1350" y="590" font-family="Arial" font-size="18" font-weight="700" text-anchor="end" fill="#172437">₹1,197</text>
+<line x1="810" y1="610" x2="1350" y2="610" stroke="#C8D0D9" stroke-width="2"/>
+<text x="810" y="650" font-family="Arial" font-size="22" font-weight="700" text-anchor="start" fill="#172437">Total</text>
+<text x="1350" y="650" font-family="Arial" font-size="22" font-weight="700" text-anchor="end" fill="#172437">₹1,197</text>
+<text x="795" y="760" font-family="Arial" font-size="21" font-weight="700" text-anchor="start" fill="#172437">Checkout details</text>
+<text x="795" y="795" font-family="Arial" font-size="16" font-weight="400" text-anchor="start" fill="#172437">Name</text>
+<rect x="795" y="805" width="570" height="42" rx="6" fill="#FFFFFF" stroke="#95A2B2" stroke-width="2"/>
+<text x="795" y="860" font-family="Arial" font-size="16" font-weight="400" text-anchor="start" fill="#172437">Email</text>
+<rect x="795" y="870" width="570" height="42" rx="6" fill="#FFFFFF" stroke="#95A2B2" stroke-width="2"/>
+<text x="795" y="925" font-family="Arial" font-size="16" font-weight="400" text-anchor="start" fill="#172437">Delivery address</text>
+<rect x="795" y="935" width="570" height="42" rx="6" fill="#FFFFFF" stroke="#95A2B2" stroke-width="2"/>
+<text x="795" y="1050" font-family="Arial" font-size="16" font-weight="400" text-anchor="start" fill="#172437">Payment method</text>
+<rect x="795" y="1064" width="270" height="50" rx="7" fill="#FFFFFF" stroke="#95A2B2" stroke-width="2"/>
+<text x="812" y="1096" font-family="Arial" font-size="17" font-weight="400" text-anchor="start" fill="#172437">( ) UPI</text>
+<rect x="1080" y="1064" width="285" height="50" rx="7" fill="#FFFFFF" stroke="#95A2B2" stroke-width="2"/>
+<text x="1096" y="1096" font-family="Arial" font-size="16" font-weight="400" text-anchor="start" fill="#172437">( ) Cash on Delivery</text>
+<rect x="795" y="1140" width="570" height="55" rx="8" fill="#E8F4F3" stroke="#287D80" stroke-width="2"/>
+<text x="1080" y="1175" font-family="Arial" font-size="20" font-weight="700" text-anchor="middle" fill="#287D80">Place Order</text>
+<text x="795" y="1235" font-family="Arial" font-size="16" font-weight="400" text-anchor="start" fill="#5B6879">Order success / error message appears here.</text>
+<rect x="1480" y="195" width="610" height="85" rx="10" fill="#EAF0FA" stroke="#20304A" stroke-width="2"/>
+<text x="1500" y="230" font-family="Arial" font-size="24" font-weight="700" text-anchor="start" fill="#172437">TAIL TOWN</text>
+<text x="1500" y="258" font-family="Arial" font-size="16" font-weight="400" text-anchor="start" fill="#5B6879">Contact Us</text>
+<text x="2070" y="238" font-family="Arial" font-size="16" font-weight="400" text-anchor="end" fill="#172437">Home  |  Cart</text>
+<text x="1500" y="335" font-family="Arial" font-size="25" font-weight="700" text-anchor="start" fill="#172437">Send us a message</text>
+<text x="1500" y="370" font-family="Arial" font-size="17" font-weight="400" text-anchor="start" fill="#5B6879">Questions about an order or a product?</text>
+<text x="1500" y="425" font-family="Arial" font-size="18" font-weight="700" text-anchor="start" fill="#172437">Name *</text>
+<rect x="1500" y="440" width="570" height="55" rx="7" fill="#FFFFFF" stroke="#95A2B2" stroke-width="2"/>
+<text x="1520" y="475" font-family="Arial" font-size="17" font-weight="400" text-anchor="start" fill="#5B6879">Enter your name</text>
+<text x="1500" y="535" font-family="Arial" font-size="18" font-weight="700" text-anchor="start" fill="#172437">Email *</text>
+<rect x="1500" y="550" width="570" height="55" rx="7" fill="#FFFFFF" stroke="#95A2B2" stroke-width="2"/>
+<text x="1520" y="585" font-family="Arial" font-size="17" font-weight="400" text-anchor="start" fill="#5B6879">you@example.com</text>
+<text x="1500" y="645" font-family="Arial" font-size="18" font-weight="700" text-anchor="start" fill="#172437">Message *</text>
+<rect x="1500" y="660" width="570" height="240" rx="7" fill="#FFFFFF" stroke="#95A2B2" stroke-width="2"/>
+<text x="1520" y="695" font-family="Arial" font-size="17" font-weight="400" text-anchor="start" fill="#5B6879">Write your message here…</text>
+<rect x="1500" y="930" width="570" height="58" rx="8" fill="#E8F4F3" stroke="#287D80" stroke-width="2"/>
+<text x="1785" y="966" font-family="Arial" font-size="20" font-weight="700" text-anchor="middle" fill="#287D80">Submit message</text>
+<rect x="1500" y="1020" width="570" height="100" rx="8" fill="#E9F5EB" stroke="#72A47D" stroke-width="2"/>
+<text x="1520" y="1058" font-family="Arial" font-size="18" font-weight="700" text-anchor="start" fill="#326E43">Validation / submission status</text>
+<text x="1520" y="1090" font-family="Arial" font-size="16" font-weight="400" text-anchor="start" fill="#326E43">Show clear success or error feedback.</text>
+<text x="1500" y="1170" font-family="Arial" font-size="17" font-weight="400" text-anchor="start" fill="#5B6879">Mandatory fields: Name, Email and Message.</text>
+<text x="1500" y="1205" font-family="Arial" font-size="17" font-weight="400" text-anchor="start" fill="#5B6879">Backend stores a valid submission in MySQL.</text>
+<text x="1100.0" y="1455" font-family="Arial" font-size="15" font-weight="400" text-anchor="middle" fill="#5B6879">Wireframe only — structure and required controls, not final visual styling.</text>
+</svg>

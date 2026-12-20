@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1450" viewBox="0 0 1900 1450">
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,8 L11,4 z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="1900" height="1450" fill="#F7F9FC"/>
+<text x="950.0" y="52" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="34" font-weight="700" fill="#20304A">Level 1 Data Flow Diagram</text>
+<text x="950.0" y="84" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" fill="#5B6879">Repeated Customer boxes represent the same external entity for a clearer layout</text>
+<line x1="55" y1="108" x2="1845" y2="108" stroke="#D9E0E8" stroke-width="2"/>
+<path d="M310,215 L430,215" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M430,265 L310,265" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M310,495 L430,495" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M430,545 L310,545" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M310,785 L430,785" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M430,835 L310,835" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M310,1085 L430,1085" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M430,1135 L310,1135" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M830,205 L1320,205" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1320,250 L830,250" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M830,500 L975,500 L975,760 L830,760" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M830,765 L1060,765 L1060,690 L1320,690" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M830,805 L1320,820" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M830,845 L1320,950" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M830,1095 L1320,1100" fill="none" stroke="#5D6B7D" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="60" y="185" width="250" height="100" rx="6" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="185.0" y="228.39999999999998" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">CUSTOMER</text>
+<text x="185.0" y="256.56" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">(browser)</text>
+<rect x="60" y="465" width="250" height="100" rx="6" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="185.0" y="508.40000000000003" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">CUSTOMER</text>
+<text x="185.0" y="536.5600000000001" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">(browser)</text>
+<rect x="60" y="755" width="250" height="100" rx="6" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="185.0" y="798.4" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">CUSTOMER</text>
+<text x="185.0" y="826.56" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">(browser)</text>
+<rect x="60" y="1055" width="250" height="100" rx="6" fill="#EAF0FA" stroke="#20304A" stroke-width="3"/>
+<text x="185.0" y="1098.4" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">CUSTOMER</text>
+<text x="185.0" y="1126.5600000000002" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#172437">(browser)</text>
+<ellipse cx="630.0" cy="232.5" rx="200.0" ry="67.5" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="630.0" y="225.29999999999998" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#172437">1.0  MANAGE PRODUCTS</text>
+<text x="630.0" y="256.02" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#172437">Browse • Search • Filter</text>
+<ellipse cx="630.0" cy="512.5" rx="200.0" ry="67.5" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="630.0" y="505.59999999999997" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#172437">2.0  MANAGE SHOPPING CART</text>
+<text x="630.0" y="535.04" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#172437">Add • Remove • Quantity • Total</text>
+<ellipse cx="630.0" cy="802.5" rx="200.0" ry="67.5" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="630.0" y="795.6" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#172437">3.0  CHECKOUT &amp; ORDERS</text>
+<text x="630.0" y="825.0400000000001" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#172437">Validate • Create order</text>
+<ellipse cx="630.0" cy="1102.5" rx="200.0" ry="67.5" fill="#E8F4F3" stroke="#287D80" stroke-width="3"/>
+<text x="630.0" y="1095.6" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#172437">4.0  SUBMIT CONTACT FORM</text>
+<text x="630.0" y="1125.04" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#172437">Validate • Store message</text>
+<rect x="1320" y="191" width="420" height="94" rx="3" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/><line x1="1320" y1="191" x2="1740" y2="191" stroke="#B1862C" stroke-width="3"/><line x1="1320" y1="204" x2="1740" y2="204" stroke="#B1862C" stroke-width="2"/>
+<text x="1530.0" y="226.2" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#172437">D1  PRODUCTS</text>
+<text x="1530.0" y="253.07999999999998" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#172437">Product records</text>
+<rect x="1320" y="661" width="420" height="94" rx="3" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/><line x1="1320" y1="661" x2="1740" y2="661" stroke="#B1862C" stroke-width="3"/><line x1="1320" y1="674" x2="1740" y2="674" stroke="#B1862C" stroke-width="2"/>
+<text x="1530.0" y="696.1999999999999" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#172437">D2  CUSTOMERS</text>
+<text x="1530.0" y="723.0799999999999" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#172437">Customer records</text>
+<rect x="1320" y="796" width="420" height="94" rx="3" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/><line x1="1320" y1="796" x2="1740" y2="796" stroke="#B1862C" stroke-width="3"/><line x1="1320" y1="809" x2="1740" y2="809" stroke="#B1862C" stroke-width="2"/>
+<text x="1530.0" y="831.1999999999999" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#172437">D3  ORDERS</text>
+<text x="1530.0" y="858.0799999999999" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#172437">Order header / total / method</text>
+<rect x="1320" y="931" width="420" height="94" rx="3" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/><line x1="1320" y1="931" x2="1740" y2="931" stroke="#B1862C" stroke-width="3"/><line x1="1320" y1="944" x2="1740" y2="944" stroke="#B1862C" stroke-width="2"/>
+<text x="1530.0" y="966.1999999999999" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#172437">D4  ORDER_ITEMS</text>
+<text x="1530.0" y="993.0799999999999" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="21" font-weight="400" fill="#172437">Product / quantity / price</text>
+<rect x="1320" y="1076" width="420" height="94" rx="3" fill="#FFF2D8" stroke="#B1862C" stroke-width="3"/><line x1="1320" y1="1076" x2="1740" y2="1076" stroke="#B1862C" stroke-width="3"/><line x1="1320" y1="1089" x2="1740" y2="1089" stroke="#B1862C" stroke-width="2"/>
+<text x="1530.0" y="1111.5" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#172437">D5  CONTACT_MESSAGES</text>
+<text x="1530.0" y="1137.1" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="400" fill="#172437">Contact form submissions</text>
+<rect x="246.5" y="160.5" width="247" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="370" y="174.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Search / category request</text>
+<rect x="291.5" y="292.5" width="157" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="370" y="306.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Product results</text>
+<rect x="255.5" y="440.5" width="229" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="370" y="454.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Add / remove / quantity</text>
+<rect x="269.0" y="571.5" width="202" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="370" y="585.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Cart items and total</text>
+<rect x="210.5" y="727.5" width="319" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="370" y="741.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Customer details + cart + UPI/COD</text>
+<rect x="242.0" y="861.5" width="256" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="370" y="875.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Order confirmation / error</text>
+<rect x="269.0" y="1029.5" width="202" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="370" y="1043.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Name, email, message</text>
+<rect x="224.0" y="1162.5" width="292" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="370" y="1176.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Validation / submission status</text>
+<rect x="974.0" y="163.5" width="202" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="1075" y="177.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Read product records</text>
+<rect x="1010.0" y="263.5" width="130" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="1075" y="277.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Product data</text>
+<rect x="895.0" y="620.5" width="310" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="1050" y="634.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Cart contents + calculated total</text>
+<rect x="989.0" y="705.5" width="202" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="1090" y="719.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Find / save customer</text>
+<rect x="982.5" y="770.5" width="175" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="1070" y="784.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Save order header</text>
+<rect x="969.5" y="887.5" width="211" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="1075" y="901.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Save order line items</text>
+<rect x="974.0" y="1051.5" width="202" height="29" rx="7" fill="#FFFFFF" stroke="#DDE4EC" stroke-width="1.5"/>
+<text x="1075" y="1065.9" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="17" fill="#172437">Save contact message</text>
+<text x="950" y="1305" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" fill="#5B6879">Flow model: requests enter the process; data stores are accessed through the Node.js backend.</text>
+<text x="950" y="1335" font-family="Arial,DejaVu Sans,sans-serif" font-size="16" fill="#5B6879">Design view only — verify exact SQL columns and error/transaction handling against implementation.</text>
+<text x="950.0" y="1430" text-anchor="middle" font-family="Arial,DejaVu Sans,sans-serif" font-size="15" fill="#5B6879">Tail Town • BCG502 SEAM Lab • Program 3: Software Design with Scrum and Jira</text>
+</svg>

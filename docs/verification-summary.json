@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-19",
+  "local_checks": {
+    "node_check_app_js": "passed",
+    "node_check_cart_core_js": "passed",
+    "node_check_backend_server_js": "passed",
+    "npm_test": {
+      "passed": 10,
+      "failed": 0,
+      "note": "7 cart unit tests + 3 static SQL schema checks; no live MySQL integration."
+    },
+    "sql_schema_static_checks": "passed (five tables and foreign-key references); not a live MySQL run"
+  },
+  "source_loc": {
+    "index.html": 118,
+    "styles.css": 562,
+    "app.js": 291,
+    "cart-core.js": 38,
+    "backend/server.js": 194,
+    "database/tail_town_schema.sql": 136,
+    "frontend_total": 1009,
+    "backend_and_sql_total": 330,
+    "full_stack_total": 1339,
+    "kloc": 1.339,
+    "counting_rule": "non-empty source lines including comments; excludes blank lines, package manifests, assets, dependencies and CI YAML"
+  },
+  "basic_cocomo_organic": {
+    "effort_person_months": 3.26,
+    "development_time_months": 3.92,
+    "average_staff": 0.83,
+    "note": "model estimates, not measured actual labour"
+  },
+  "live_jira": {
+    "project": "TAIL",
+    "issue_count": 39,
+    "sprints": {
+      "TAIL Sprint 1": {
+        "id": 36,
+        "state": "closed",
+        "issues": 18,
+        "done": 18
+      },
+      "TAIL Sprint 2": {
+        "id": 69,
+        "state": "future",
+        "issues": 5,
+        "done": 0
+      },
+      "TAIL Sprint 3 - Design and XP Preparation": {
+        "id": 103,
+        "state": "future",
+        "issues": 9,
+        "done": 0,
+        "planned_story_points": 25
+      }
+    },
+    "new_issues": [
+      "TAIL-37",
+      "TAIL-38",
+      "TAIL-39",
+      "TAIL-40",
+      "TAIL-41",
+      "TAIL-42",
+      "TAIL-43",
+      "TAIL-44",
+      "TAIL-45",
+      "TAIL-46",
+      "TAIL-47"
+    ],
+    "xp_iteration_stories": {
+      "TAIL-45": 3,
+      "TAIL-46": 2,
+      "TAIL-47": 2
+    },
+    "change_request": {
+      "key": "TAIL-37",
+      "state": "To Do",
+      "approval": "pending"
+    },
+    "attachment_upload": "not completed; Atlassian upload hostname DNS resolution failed",
+    "github_branch_creation": "not completed; integration returned HTTP 403"
+  },
+  "human_or_external_actions_pending": [
+    "genuine Program 2 user interviews/questionnaire responses from at least three users",
+    "Program 4 Sprint 3 execution, completed points, velocity/burndown, and actual-effort comparison",
+    "genuine Program 6 pair programming with driver/navigator switches, sprint review and retrospective",
+    "Program 7 change-control approval on TAIL-37",
+    "GitHub publication if desired; existing main branch unchanged because GitHub returned HTTP 403 for branch creation",
+    "Jira attachments; upload host DNS lookup for mcp.atlassian.com failed",
+    "live MySQL integration verification"
+  ]
+}
